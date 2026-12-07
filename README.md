@@ -1,2 +1,3 @@
-# refan-seo-report
-Refan Perfumes SEO Audit &amp; Growth Proposal
+# Refan Perfumes SEO Report
+Static site. Push to GitHub, then import the repo in Vercel (Framework: Other, no build command).
+Edit index.html to change content. Images are in /assets.
